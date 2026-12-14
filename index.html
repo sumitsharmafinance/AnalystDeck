@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AnalystDeck — Intrinsic Valuation & Fundamental Research Suite</title>
+  <meta name="description" content="Institutional-grade desktop intrinsic valuation software for Windows. Sector-bifurcated FCFF/WACC, Excess Return, and APV engines with live-formula Excel and PDF exports." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-mark">AD</div>
+        <div>AnalystDeck <span class="sub">by Sumit Sharma</span></div>
+      </a>
+      <nav class="nav-links">
+        <a href="#engines">Valuation Engines</a>
+        <a href="#suite">3-App Suite</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="#pricing" class="btn btn-gold btn-sm">Get Pro — ₹299</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Windows Desktop Suite • Offline Ed25519 Licensing</div>
+          <h1>Institutional <span class="gold">Intrinsic Valuation</span> Without Template Guesswork.</h1>
+          <p class="lead">
+            AnalystDeck routes companies across sector-specific valuation engines—<strong>FCFF / WACC</strong>,
+            <strong>Excess Return</strong> for banks and insurers, and <strong>Adjusted Present Value (APV)</strong>—backed by primary-source SEC EDGAR and BSE/NSE filings, reinvestment-linked growth locks, and live-formula Excel workbooks.
+          </p>
+          <div class="hero-actions">
+            <a href="#pricing" id="hero-pro-cta" class="btn btn-gold">Unlock Pro — ₹299</a>
+            <a href="#engines" class="btn btn-outline">Explore Valuation Engines</a>
+          </div>
+          <div class="hero-meta">
+            <span>One-time lifetime license</span>
+            <span>Unlocks all 3 AnalystDeck apps</span>
+            <span>Works on up to 2 Windows PCs</span>
+          </div>
+        </div>
+
+        <div class="cockpit-preview" aria-label="Interactive Engine Preview">
+          <div class="cockpit-header">
+            <div class="cockpit-dots"><i></i><i></i><i></i></div>
+            <span id="preview-badge" class="badge-pill">FCFF / WACC • CYCLICAL & INDUSTRIAL</span>
+          </div>
+          <div class="sector-tabs">
+            <button type="button" class="sector-tab active" data-engine="corporate">FCFF / WACC</button>
+            <button type="button" class="sector-tab" data-engine="bank">Banks (Excess Ret.)</button>
+            <button type="button" class="sector-tab" data-engine="apv">High-Leverage APV</button>
+          </div>
+          <div id="preview-rows" class="metric-rows"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 Core Engines -->
+    <section id="engines">
+      <div class="container">
+        <div class="section-head">
+          <h2>True Sector-Bifurcated Valuation Math</h2>
+          <p>Applying a generic corporate DCF to a commercial bank or an LBO produces distorted numbers. AnalystDeck adapts both the underlying equations and the assumption schedule to each business model.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <span class="card-tag">ENGINE 01 • FCFF / WACC</span>
+            <h3>Operating &amp; R&amp;D-Intensive Firms</h3>
+            <p>Built for manufacturing, consumer, software, pharma, platform, and cyclical businesses with strict reinvestment discipline.</p>
+            <ul>
+              <li>Reinvestment locked to &Delta;Revenue / Sales-to-Capital</li>
+              <li>3-yr, 5-yr &amp; 10-yr R&amp;D capitalization schedules</li>
+              <li>Cumulative NOL tax-loss carryforward tracking</li>
+              <li>Full Equity Bridge (leases, minority interest, options)</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">ENGINE 02 • EXCESS RETURN</span>
+            <h3>Banks, NBFCs &amp; Insurance</h3>
+            <p>Hard-blocks corporate WACC and Working Capital Days for financial institutions where debt is operating raw material.</p>
+            <ul>
+              <li>Values Beginning Book Equity + PV of Excess Returns</li>
+              <li>Regulatory Tier-1 retention lock (g / ROE)</li>
+              <li>Cost of Equity (Ke) via bottom-up financial beta</li>
+              <li>Smooth terminal ROE convergence toward Ke</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">ENGINE 03 • APV</span>
+            <h3>High-Leverage &amp; Infra SPVs</h3>
+            <p>Separates unlevered operating value from financing side effects when capital structure changes rapidly over time.</p>
+            <ul>
+              <li>Unlevered firm value discounted at Ku</li>
+              <li>Explicit interest tax shield schedule</li>
+              <li>Synthetic-rating default probability &amp; distress haircut</li>
+              <li>Coherent Bear / Base / Bull scenario solver</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cross-App Suite -->
+    <section id="suite">
+      <div class="container">
+        <div class="section-head">
+          <h2>One License Key. Three Desktop Applications.</h2>
+          <p>Activating AnalystDeck Pro on your Windows PC unlocks the entire AnalystDeck research workflow automatically.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <span class="card-tag">APP 01</span>
+            <h3>Intrinsic Valuation</h3>
+            <p>Multi-engine DCF, Excess Return, APV, Reverse-DCF implied growth solver, Dark &amp; Institutional Light themes, and live-formula Excel + PDF reports.</p>
+          </div>
+          <div class="card">
+            <span class="card-tag">APP 02</span>
+            <h3>Intrinsic Fundamentals</h3>
+            <p>Multi-year financial statement decomposition, DuPont ROE drivers, capital allocation diagnostics, and quality-of-earnings checks.</p>
+          </div>
+          <div class="card">
+            <span class="card-tag">APP 03</span>
+            <h3>Investment Job Radar</h3>
+            <p>Curated tracking and workflow organization for equity research, investment banking, asset management, and quantitative finance roles.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <h2>Simple Lifetime Pricing</h2>
+          <p>Start with the Free Edition or unlock the full institutional suite with a single one-time payment—no recurring subscription.</p>
+          <div class="currency-switch" role="group" aria-label="Currency selector">
+            <button type="button" class="curr-btn active" data-curr="INR">India (INR ₹)</button>
+            <button type="button" class="curr-btn" data-curr="USD">International (USD $)</button>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="price-card">
+            <div class="price-tier">Free Edition</div>
+            <div id="free-price" class="price-amount">₹0</div>
+            <div class="price-sub">Free forever • No credit card required</div>
+            <ul class="price-list">
+              <li>Simple Mode intrinsic valuation</li>
+              <li>Base Case valuation across all 3 engines</li>
+              <li>SEC EDGAR, BSE/NSE &amp; CSV statement ingestion</li>
+              <li>Core Decision Cockpit sanity diagnostics</li>
+              <li>Dark Mode &amp; Institutional White/Blue Light Mode</li>
+            </ul>
+            <a href="#faq" class="btn btn-outline">Available on Windows / Microsoft Store</a>
+          </div>
+
+          <div class="price-card featured">
+            <div class="price-tier">AnalystDeck Pro • All-Access</div>
+            <div id="pro-price" class="price-amount">₹299</div>
+            <div id="pro-sub" class="price-sub">One-time payment (INR) • Lifetime access • Up to 2 Windows PCs</div>
+            <ul class="price-list">
+              <li>Unlocks all 3 AnalystDeck Windows desktop apps</li>
+              <li>Detailed Mode (year-by-year growth, margins, NOLs &amp; R&amp;D)</li>
+              <li>Editable Worst (Bear) / Base / Best (Bull) scenarios</li>
+              <li>Reverse-DCF market-implied expectations solver</li>
+              <li>Unwatermarked Live-Formula Excel (.xlsx) &amp; PDF exports</li>
+              <li>Offline Ed25519 cryptographic key activation</li>
+            </ul>
+            <button type="button" id="buy-pro-btn" class="btn btn-gold" onclick="handleBuyPro()">Buy Pro License Key — ₹299</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="container">
+        <div class="section-head">
+          <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>How does license key activation work?</summary>
+            <p>After purchase, you receive a signed <code>ADECK-...</code> license key. Open any AnalystDeck app on Windows, click <strong>Upgrade / Enter Key</strong>, and paste your key. Verification runs locally using offline Ed25519 cryptography and activates Pro across all three AnalystDeck apps on that PC (up to 2 Windows devices per license).</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is this a subscription or a one-time payment?</summary>
+            <p>AnalystDeck Pro is a one-time payment of <strong>₹299</strong> (India) or <strong>$5</strong> (International) for lifetime access to the current major release across up to 2 personal Windows computers.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Where does financial statement data come from?</summary>
+            <p>Intrinsic Valuation supports primary regulatory filings from <strong>SEC EDGAR</strong> (US companies), <strong>BSE/NSE XBRL and Annual Report PDFs</strong> (Indian companies), as well as user-uploaded Excel/CSV financial statements.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What is your refund policy?</summary>
+            <p>We offer a straightforward <strong>7-day refund policy</strong> if the software does not work on your Windows system or fails to meet your modeling workflow. See our <a href="refund.html" style="color: var(--gold-light); text-decoration: underline;">Refund Policy</a> for details.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Direct / Pending Checkout Modal -->
+  <div id="purchase-modal" class="modal-backdrop" onclick="if(event.target===this)closePurchaseModal()">
+    <div class="modal-box">
+      <h3>Get AnalystDeck Pro (₹299 / $5)</h3>
+      <p>Automated Dodo Payments checkout is currently being finalized. To get your instant lifetime <code>ADECK-...</code> license key right away:</p>
+      <div class="code-pill">Email: mailme0219@gmail.com<br/>Subject: AnalystDeck Pro License (₹299 / $5)</div>
+      <p>Include your name and preferred currency (INR ₹299 via UPI or USD $5), and your signed key will be delivered directly to your inbox.</p>
+      <button type="button" class="btn btn-gold btn-sm" onclick="closePurchaseModal()">Close</button>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>AnalystDeck</strong> &copy; 2026 Sumit Sharma. Educational &amp; analytical software only—not investment advice.
+        <br />Support: <a href="mailto:mailme0219@gmail.com" style="color: var(--gold-primary);">mailme0219@gmail.com</a>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="refund.html">Refund Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
