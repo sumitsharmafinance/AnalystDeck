@@ -3,27 +3,36 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AnalystDeck — Intrinsic Valuation & Fundamental Research Suite</title>
-  <meta name="description" content="Institutional-grade desktop intrinsic valuation software for Windows. Sector-bifurcated FCFF/WACC, Excess Return, and APV engines with live-formula Excel and PDF exports." />
+  <title>AnalystDeck — Intrinsic Valuation &amp; Fundamental Research Suite</title>
+  <meta name="description" content="Institutional-grade Windows desktop valuation software. Buy once, own it forever. Free Edition, ₹299 Single App, or ₹399 All-3-Apps Suite." />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <div class="grid-backdrop" aria-hidden="true"></div>
+
   <header class="navbar">
     <div class="container nav-inner">
       <a href="index.html" class="brand">
-        <div class="brand-mark">AD</div>
-        <div>AnalystDeck <span class="sub">by Sumit Sharma</span></div>
+        <div class="brand-mark-box">
+          <img src="assets/logo-mark.png" alt="AnalystDeck Logo" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">AnalystDeck</span>
+          <span class="brand-sub">Intrinsic Valuation Suite</span>
+        </div>
       </a>
       <nav class="nav-links">
+        <a href="#inside">Inside the App</a>
         <a href="#engines">Valuation Engines</a>
         <a href="#suite">3-App Suite</a>
-        <a href="#pricing">Pricing</a>
+        <a href="#pricing">Pricing (₹0 / ₹299 / ₹399)</a>
         <a href="#faq">FAQ</a>
       </nav>
-      <a href="#pricing" class="btn btn-gold btn-sm">Get Pro — ₹299</a>
+      <a href="#pricing" id="nav-cta" class="btn btn-gold btn-sm">Own Forever — From ₹299</a>
     </div>
   </header>
 
@@ -32,153 +41,342 @@
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <div class="eyebrow">Windows Desktop Suite • Offline Ed25519 Licensing</div>
-          <h1>Institutional <span class="gold">Intrinsic Valuation</span> Without Template Guesswork.</h1>
+          <div class="forever-pill"><span class="forever-dot"></span> Once You Buy, The App Is Yours Forever • Zero Subscriptions</div>
+          <h1>Institutional <span class="gold-grad">Intrinsic Valuation</span> Built Strictly on Numbers.</h1>
           <p class="lead">
             AnalystDeck routes companies across sector-specific valuation engines—<strong>FCFF / WACC</strong>,
-            <strong>Excess Return</strong> for banks and insurers, and <strong>Adjusted Present Value (APV)</strong>—backed by primary-source SEC EDGAR and BSE/NSE filings, reinvestment-linked growth locks, and live-formula Excel workbooks.
+            <strong>Equity Excess Return</strong> for banks and insurers, and <strong>Adjusted Present Value (APV)</strong>—backed by primary-source SEC EDGAR and BSE/NSE filings, reinvestment-locked growth, and dynamic live-formula Excel workbooks.
           </p>
           <div class="hero-actions">
-            <a href="#pricing" id="hero-pro-cta" class="btn btn-gold">Unlock Pro — ₹299</a>
-            <a href="#engines" class="btn btn-outline">Explore Valuation Engines</a>
+            <a href="#pricing" id="hero-cta" class="btn btn-gold">Buy Once, Own Forever — ₹299 / ₹399</a>
+            <a href="#inside" class="btn btn-obsidian">See Inside the App</a>
           </div>
-          <div class="hero-meta">
-            <span>One-time lifetime license</span>
-            <span>Unlocks all 3 AnalystDeck apps</span>
-            <span>Works on up to 2 Windows PCs</span>
+          <div class="own-forever-banner">
+            <div class="own-item">
+              <strong>Yours Forever</strong>
+              <span>One-time payment, no renewals</span>
+            </div>
+            <div class="own-item">
+              <strong>3 Core Engines</strong>
+              <span>FCFF/WACC, Excess Return &amp; APV</span>
+            </div>
+            <div class="own-item">
+              <strong>Up to 2 PCs</strong>
+              <span>Offline Ed25519 key activation</span>
+            </div>
           </div>
         </div>
 
-        <div class="cockpit-preview" aria-label="Interactive Engine Preview">
-          <div class="cockpit-header">
-            <div class="cockpit-dots"><i></i><i></i><i></i></div>
-            <span id="preview-badge" class="badge-pill">FCFF / WACC • CYCLICAL & INDUSTRIAL</span>
+        <!-- Interactive Quantitative Terminal + Live DCF Sandbox -->
+        <div class="quant-terminal" aria-label="Interactive Valuation Engine Explorer">
+          <div class="term-header">
+            <div class="term-dots"><i></i><i></i><i></i></div>
+            <span id="engine-badge" class="term-tag">FCFF / WACC • OPERATING &amp; CYCLICAL</span>
           </div>
-          <div class="sector-tabs">
-            <button type="button" class="sector-tab active" data-engine="corporate">FCFF / WACC</button>
-            <button type="button" class="sector-tab" data-engine="bank">Banks (Excess Ret.)</button>
-            <button type="button" class="sector-tab" data-engine="apv">High-Leverage APV</button>
+          <div class="engine-tabs">
+            <button type="button" class="engine-tab active" data-engine="corporate">FCFF / WACC</button>
+            <button type="button" class="engine-tab" data-engine="bank">Banks (Excess Ret.)</button>
+            <button type="button" class="engine-tab" data-engine="apv">High-Leverage APV</button>
           </div>
-          <div id="preview-rows" class="metric-rows"></div>
+          <div id="engine-rows" class="num-rows"></div>
+
+          <div class="dcf-sandbox">
+            <div class="sandbox-top">
+              <span>Live Reinvestment-Locked DCF Sandbox</span>
+              <span>Drag Sliders</span>
+            </div>
+            <div class="slider-line">
+              <label for="sim-growth">5-Yr Revenue Growth CAGR</label>
+              <span id="sim-growth-val" class="slider-val">10.0%</span>
+              <input type="range" id="sim-growth" min="3" max="22" step="0.5" value="10.0" />
+            </div>
+            <div class="slider-line">
+              <label for="sim-wacc">Discount Rate (WACC)</label>
+              <span id="sim-wacc-val" class="slider-val">10.50%</span>
+              <input type="range" id="sim-wacc" min="7.5" max="15.0" step="0.25" value="10.50" />
+            </div>
+            <div class="sandbox-grid">
+              <div class="sb-box">
+                <span>WORST (BEAR)</span>
+                <strong id="out-bear">₹148</strong>
+              </div>
+              <div class="sb-box highlight">
+                <span>BASE CASE IV</span>
+                <strong id="out-base">₹216</strong>
+              </div>
+              <div class="sb-box">
+                <span>BEST (BULL)</span>
+                <strong id="out-bull">₹318</strong>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- 3 Core Engines -->
+    <!-- Inside the App 5-Tab Showcase -->
+    <section id="inside" class="inside-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Inside the Software</span>
+          <h2>Explore Every Workspace Inside Intrinsic Valuation</h2>
+          <p>Click through all five modules of the Windows desktop suite—from EIC &amp; 10-K research in Light Mode to live assumption overrides, multi-scenario Valuation Bridges, Excel/PDF exports, and the Decision Cockpit.</p>
+        </div>
+
+        <div class="screen-tabs" role="tablist">
+          <button type="button" class="screen-tab-btn" data-screen="eic">1. EIC &amp; 10-K Research</button>
+          <button type="button" class="screen-tab-btn" data-screen="assumptions">2. Assumptions &amp; Scenarios</button>
+          <button type="button" class="screen-tab-btn active" data-screen="preview">3. Model Preview &amp; Bridge</button>
+          <button type="button" class="screen-tab-btn" data-screen="export">4. Export &amp; History</button>
+          <button type="button" class="screen-tab-btn" data-screen="decision">5. Decision &amp; Teach Me</button>
+        </div>
+
+        <div class="app-window">
+          <div class="app-window-bar">
+            <div class="app-window-left">
+              <div class="term-dots"><i></i><i></i><i></i></div>
+              <span id="showcase-title">3. Model Preview — Multi-Scenario Valuation Bridge (Worst / Base / Best) &amp; Reverse-DCF</span>
+            </div>
+            <span id="showcase-chip" class="gold-chip">FCFF / WACC • Excess Return • APV</span>
+          </div>
+          <img id="showcase-img" src="assets/screen-preview.png" alt="Inside AnalystDeck Intrinsic Valuation Software" />
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <span class="card-badge">NO FREE GROWTH</span>
+            <h3>Reinvestment-Locked Projections</h3>
+            <p>Forecast reinvestment is bound directly to incremental revenue divided by discovered Sales-to-Capital—preventing unrealistic high-growth, zero-capex DCF distortions.</p>
+          </div>
+          <div class="card">
+            <span class="card-badge blue">COHERENT SCENARIOS</span>
+            <h3>Editable Bear / Base / Bull</h3>
+            <p>All three scenarios execute the full sector-specific engine with inspectable revenue growth, operating margin/ROE, discount rate, and failure-risk inputs.</p>
+          </div>
+          <div class="card">
+            <span class="card-badge">AUDIT-READY EXPORTS</span>
+            <h3>Live-Formula Excel &amp; PDF</h3>
+            <p>Export 5-tab dynamic Excel workbooks (<code>=SUM</code>, <code>=IF</code>, cross-sheet links, 5&times;5 sensitivity matrix) and clean 2-page institutional PDF summaries.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 Core Valuation Engines -->
     <section id="engines">
       <div class="container">
-        <div class="section-head">
+        <div class="section-header">
+          <span class="section-kicker">Quantitative Architecture</span>
           <h2>True Sector-Bifurcated Valuation Math</h2>
-          <p>Applying a generic corporate DCF to a commercial bank or an LBO produces distorted numbers. AnalystDeck adapts both the underlying equations and the assumption schedule to each business model.</p>
+          <p>Applying a standard corporate DCF to a commercial bank or an infrastructure SPV produces broken numbers. AnalystDeck adapts both the underlying equations and the UI schedule to each business model.</p>
         </div>
+
         <div class="grid-3">
           <article class="card">
-            <span class="card-tag">ENGINE 01 • FCFF / WACC</span>
-            <h3>Operating &amp; R&amp;D-Intensive Firms</h3>
-            <p>Built for manufacturing, consumer, software, pharma, platform, and cyclical businesses with strict reinvestment discipline.</p>
-            <ul>
-              <li>Reinvestment locked to &Delta;Revenue / Sales-to-Capital</li>
+            <span class="card-badge blue">ENGINE 01 • FCFF / WACC</span>
+            <h3>Operating, Tech &amp; Cyclical Firms</h3>
+            <p>Designed for industrial, consumer, software, pharma, platform, real estate, and commodity companies.</p>
+            <ul class="check-bullets">
               <li>3-yr, 5-yr &amp; 10-yr R&amp;D capitalization schedules</li>
               <li>Cumulative NOL tax-loss carryforward tracking</li>
-              <li>Full Equity Bridge (leases, minority interest, options)</li>
+              <li>Clean Risk-Free Rate (nominal minus sovereign spread)</li>
+              <li>Complete Equity Bridge (leases, minority interest, options)</li>
             </ul>
           </article>
 
           <article class="card">
-            <span class="card-tag">ENGINE 02 • EXCESS RETURN</span>
+            <span class="card-badge">ENGINE 02 • EXCESS RETURN</span>
             <h3>Banks, NBFCs &amp; Insurance</h3>
-            <p>Hard-blocks corporate WACC and Working Capital Days for financial institutions where debt is operating raw material.</p>
-            <ul>
-              <li>Values Beginning Book Equity + PV of Excess Returns</li>
+            <p>Hard-blocks corporate WACC and Working Capital Days where financial leverage is operating raw material.</p>
+            <ul class="check-bullets">
+              <li>Beginning Book Equity + PV of Equity Excess Returns</li>
               <li>Regulatory Tier-1 retention lock (g / ROE)</li>
-              <li>Cost of Equity (Ke) via bottom-up financial beta</li>
+              <li>Bottom-up financial beta Cost of Equity (Ke)</li>
               <li>Smooth terminal ROE convergence toward Ke</li>
             </ul>
           </article>
 
           <article class="card">
-            <span class="card-tag">ENGINE 03 • APV</span>
+            <span class="card-badge blue">ENGINE 03 • APV</span>
             <h3>High-Leverage &amp; Infra SPVs</h3>
-            <p>Separates unlevered operating value from financing side effects when capital structure changes rapidly over time.</p>
-            <ul>
-              <li>Unlevered firm value discounted at Ku</li>
-              <li>Explicit interest tax shield schedule</li>
+            <p>Separates unlevered operating enterprise value from financing tax shields and distress risk.</p>
+            <ul class="check-bullets">
+              <li>Unlevered cash flows discounted at Ku</li>
+              <li>Explicit debt interest tax shield schedule</li>
               <li>Synthetic-rating default probability &amp; distress haircut</li>
-              <li>Coherent Bear / Base / Bull scenario solver</li>
+              <li>Full Bear / Base / Bull scenario &amp; Excel parity</li>
             </ul>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Cross-App Suite -->
+    <!-- 3-App Suite -->
     <section id="suite">
       <div class="container">
-        <div class="section-head">
-          <h2>One License Key. Three Desktop Applications.</h2>
-          <p>Activating AnalystDeck Pro on your Windows PC unlocks the entire AnalystDeck research workflow automatically.</p>
+        <div class="section-header">
+          <span class="section-kicker">The Three-Layer AnalystDeck</span>
+          <h2>Three Focused Windows Desktop Applications</h2>
+          <p>Choose Intrinsic Valuation alone at ₹299, or unlock all three applications forever with the ₹399 Complete Suite key.</p>
         </div>
+
+        <div class="suite-banner">
+          <img src="assets/logo-full.png" alt="AnalystDeck Official Logo" />
+          <div>
+            <h3>Built for Fundamental &amp; Quantitative Finance Workflows</h3>
+            <p>
+              Every application in the AnalystDeck suite runs natively on Windows with local-first data storage, crisp tabular numbers, and zero cloud subscription lock-in. Once you buy a license, it belongs to you forever.
+            </p>
+          </div>
+        </div>
+
         <div class="grid-3">
           <div class="card">
-            <span class="card-tag">APP 01</span>
+            <span class="card-badge">APP 01</span>
             <h3>Intrinsic Valuation</h3>
-            <p>Multi-engine DCF, Excess Return, APV, Reverse-DCF implied growth solver, Dark &amp; Institutional Light themes, and live-formula Excel + PDF reports.</p>
+            <p>Multi-engine DCF, Excess Return, APV, Reverse-DCF implied expectations solver, Dual Dark/Light themes, and live-formula Excel + PDF reporting.</p>
           </div>
           <div class="card">
-            <span class="card-tag">APP 02</span>
+            <span class="card-badge blue">APP 02</span>
             <h3>Intrinsic Fundamentals</h3>
-            <p>Multi-year financial statement decomposition, DuPont ROE drivers, capital allocation diagnostics, and quality-of-earnings checks.</p>
+            <p>Multi-year financial statement decomposition, DuPont ROE drivers, capital allocation tracking, and quality-of-earnings diagnostics.</p>
           </div>
           <div class="card">
-            <span class="card-tag">APP 03</span>
+            <span class="card-badge">APP 03</span>
             <h3>Investment Job Radar</h3>
-            <p>Curated tracking and workflow organization for equity research, investment banking, asset management, and quantitative finance roles.</p>
+            <p>Structured discovery and application workflow tracking for equity research, investment banking, asset management, and quantitative finance roles.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Pricing -->
+    <!-- Pricing: Free (₹0) + Single App (₹299 Forever) + All 3 Apps Suite (₹399 Forever) -->
     <section id="pricing">
       <div class="container">
-        <div class="section-head">
-          <h2>Simple Lifetime Pricing</h2>
-          <p>Start with the Free Edition or unlock the full institutional suite with a single one-time payment—no recurring subscription.</p>
+        <div class="section-header">
+          <span class="section-kicker">Transparent One-Time Pricing</span>
+          <h2>Once You Buy, The App Is Yours Forever</h2>
+          <p>Start with the complete Free Edition, unlock <strong>Intrinsic Valuation Pro for ₹299</strong>, or get <strong>all 3 AnalystDeck apps for ₹399</strong>—one single payment, yours forever.</p>
+          <div class="forever-callout">No Monthly Subscriptions • No Renewal Fees • Lifetime License on Up to 2 Windows PCs</div>
+          <br />
           <div class="currency-switch" role="group" aria-label="Currency selector">
             <button type="button" class="curr-btn active" data-curr="INR">India (INR ₹)</button>
             <button type="button" class="curr-btn" data-curr="USD">International (USD $)</button>
           </div>
         </div>
 
-        <div class="pricing-grid">
+        <div class="pricing-3-grid">
+          <!-- Tier 1: Free Version -->
           <div class="price-card">
-            <div class="price-tier">Free Edition</div>
-            <div id="free-price" class="price-amount">₹0</div>
-            <div class="price-sub">Free forever • No credit card required</div>
-            <ul class="price-list">
-              <li>Simple Mode intrinsic valuation</li>
-              <li>Base Case valuation across all 3 engines</li>
-              <li>SEC EDGAR, BSE/NSE &amp; CSV statement ingestion</li>
-              <li>Core Decision Cockpit sanity diagnostics</li>
-              <li>Dark Mode &amp; Institutional White/Blue Light Mode</li>
+            <div class="tier-kicker">Tier 01 • Starter</div>
+            <div class="tier-title">Free Edition</div>
+            <div id="free-price" class="price-figure">₹0</div>
+            <div class="price-forever-note">Free forever • No credit card required</div>
+            <ul class="price-features">
+              <li><strong>Simple Mode</strong> intrinsic valuation</li>
+              <li><strong>Base Case</strong> valuation across all 3 engines (FCFF/WACC, Excess Return &amp; APV)</li>
+              <li><strong>SEC EDGAR</strong> (US) &amp; <strong>BSE/NSE</strong> (India) filing ingestion</li>
+              <li><strong>CSV / Excel</strong> financial statement import</li>
+              <li><strong>Core Decision Cockpit</strong> sanity &amp; reinvestment checks</li>
+              <li><strong>Dual UI Themes:</strong> Pitch-Black/Gold Dark Mode &amp; White/Blue Light Mode</li>
+              <li><strong>Local-first SQLite</strong> model storage on your PC</li>
             </ul>
-            <a href="#faq" class="btn btn-outline">Available on Windows / Microsoft Store</a>
+            <a href="#faq" class="btn btn-obsidian btn-full">Download Free Edition</a>
           </div>
 
-          <div class="price-card featured">
-            <div class="price-tier">AnalystDeck Pro • All-Access</div>
-            <div id="pro-price" class="price-amount">₹299</div>
-            <div id="pro-sub" class="price-sub">One-time payment (INR) • Lifetime access • Up to 2 Windows PCs</div>
-            <ul class="price-list">
-              <li>Unlocks all 3 AnalystDeck Windows desktop apps</li>
-              <li>Detailed Mode (year-by-year growth, margins, NOLs &amp; R&amp;D)</li>
-              <li>Editable Worst (Bear) / Base / Best (Bull) scenarios</li>
-              <li>Reverse-DCF market-implied expectations solver</li>
-              <li>Unwatermarked Live-Formula Excel (.xlsx) &amp; PDF exports</li>
-              <li>Offline Ed25519 cryptographic key activation</li>
+          <!-- Tier 2: Single App Pro (₹299) -->
+          <div class="price-card single-pro">
+            <div class="tier-kicker">Tier 02 • Single App</div>
+            <div class="tier-title">Intrinsic Valuation Pro</div>
+            <div id="single-price" class="price-figure">₹299</div>
+            <div class="price-forever-note">One-time payment • Yours forever (up to 2 PCs)</div>
+            <ul class="price-features">
+              <li>Everything in <strong>Free Edition</strong></li>
+              <li><strong>Detailed Mode:</strong> year-by-year revenue growth, margins, R&amp;D capitalization (3y/5y/10y) &amp; NOL carryforwards</li>
+              <li><strong>Editable Scenario Engine:</strong> Worst (Bear), Base &amp; Best (Bull) driver matrix</li>
+              <li><strong>Reverse-DCF Solver:</strong> market-implied growth &amp; ROE</li>
+              <li><strong>Bottom-Up Beta</strong> &amp; Country Risk Premium builder</li>
+              <li><strong>Unwatermarked Exports:</strong> 5-tab Live-Formula Excel (<code>.xlsx</code>) &amp; 2-page PDF reports</li>
+              <li><strong>Lifetime Updates</strong> for the current major release</li>
             </ul>
-            <button type="button" id="buy-pro-btn" class="btn btn-gold" onclick="handleBuyPro()">Buy Pro License Key — ₹299</button>
+            <button type="button" id="buy-299-btn" class="btn btn-obsidian btn-full" onclick="handleTierCheckout('single')">Buy Intrinsic Valuation — ₹299 Forever</button>
           </div>
+
+          <!-- Tier 3: All 3 Apps Suite (₹399) -->
+          <div class="price-card suite-pro">
+            <span class="tier-ribbon">All 3 Apps • Best Value</span>
+            <div class="tier-kicker">Tier 03 • Complete Deck</div>
+            <div class="tier-title">AnalystDeck 3-App Suite</div>
+            <div id="suite-price" class="price-figure">₹399</div>
+            <div class="price-forever-note">One-time payment • All 3 apps yours forever (up to 2 PCs)</div>
+            <ul class="price-features">
+              <li>Everything in <strong>Intrinsic Valuation Pro</strong></li>
+              <li><strong>Unlocks App 1: Intrinsic Valuation Pro</strong> (Full multi-engine DCF, Excess Return, APV &amp; live Excel/PDF exports)</li>
+              <li><strong>Unlocks App 2: Intrinsic Fundamentals Pro</strong> (Financial statement decomposition, DuPont ROE &amp; quality-of-earnings diagnostics)</li>
+              <li><strong>Unlocks App 3: Investment Job Radar Pro</strong> (Equity research, IB, asset management &amp; quant role tracker)</li>
+              <li><strong>Single Master Key:</strong> one <code>ADECK-...</code> key activates all 3 apps offline</li>
+              <li><strong>Yours Forever:</strong> zero subscriptions, zero recurring fees</li>
+            </ul>
+            <button type="button" id="buy-399-btn" class="btn btn-gold btn-full" onclick="handleTierCheckout('suite')">Buy All 3 Apps Suite — ₹399 Forever</button>
+          </div>
+        </div>
+
+        <!-- Feature Comparison Matrix -->
+        <div class="table-wrap">
+          <table class="matrix-table">
+            <thead>
+              <tr>
+                <th>Feature / Application</th>
+                <th>Free (₹0)</th>
+                <th>Single App (₹299)</th>
+                <th>All 3 Apps (₹399)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Sector-Bifurcated Engines (FCFF/WACC, Excess Return, APV)</td>
+                <td class="yes">✓ Base Case</td>
+                <td class="yes">✓ Bear / Base / Bull</td>
+                <td class="yes">✓ Bear / Base / Bull</td>
+              </tr>
+              <tr>
+                <td>SEC EDGAR (US) &amp; BSE/NSE (India) Filing Ingestion</td>
+                <td class="yes">✓</td>
+                <td class="yes">✓</td>
+                <td class="yes">✓</td>
+              </tr>
+              <tr>
+                <td>Detailed Year-by-Year Overrides, R&amp;D Cap &amp; NOL Carryforwards</td>
+                <td class="no">—</td>
+                <td class="yes">✓</td>
+                <td class="yes">✓</td>
+              </tr>
+              <tr>
+                <td>Reverse-DCF Market-Implied Expectations Solver</td>
+                <td class="no">—</td>
+                <td class="yes">✓</td>
+                <td class="yes">✓</td>
+              </tr>
+              <tr>
+                <td>Unwatermarked Live-Formula Excel (.xlsx) &amp; PDF Reports</td>
+                <td class="no">—</td>
+                <td class="yes">✓</td>
+                <td class="yes">✓</td>
+              </tr>
+              <tr>
+                <td>Intrinsic Fundamentals Pro (App 2) &amp; Investment Job Radar Pro (App 3)</td>
+                <td class="no">—</td>
+                <td class="no">—</td>
+                <td class="yes">✓ Included Forever</td>
+              </tr>
+              <tr>
+                <td>Ownership Model (Up to 2 Windows PCs)</td>
+                <td class="yes">Free Forever</td>
+                <td class="yes">Yours Forever</td>
+                <td class="yes">Yours Forever</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </div>
     </section>
@@ -186,47 +384,52 @@
     <!-- FAQ -->
     <section id="faq">
       <div class="container">
-        <div class="section-head">
+        <div class="section-header">
+          <span class="section-kicker">Licensing &amp; Support</span>
           <h2>Frequently Asked Questions</h2>
         </div>
         <div class="faq-list">
           <details class="faq-item">
+            <summary>Does "yours forever" really mean zero recurring charges?</summary>
+            <p>Yes. Both the <strong>₹299 Single App</strong> license and the <strong>₹399 All-3-Apps Suite</strong> license are one-time payments. Once activated on your Windows PC, your license never expires and you will never be billed a monthly or annual subscription fee.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What is the difference between the ₹299 and ₹399 plans?</summary>
+            <p>The <strong>₹299 ($5)</strong> plan unlocks all Pro features inside <strong>Intrinsic Valuation</strong>. For just ₹100 more, the <strong>₹399 ($7)</strong> Complete Suite unlocks <strong>Intrinsic Valuation Pro</strong>, <strong>Intrinsic Fundamentals Pro</strong>, and <strong>Investment Job Radar Pro</strong> using a single master license key across up to 2 Windows PCs.</p>
+          </details>
+          <details class="faq-item">
             <summary>How does license key activation work?</summary>
-            <p>After purchase, you receive a signed <code>ADECK-...</code> license key. Open any AnalystDeck app on Windows, click <strong>Upgrade / Enter Key</strong>, and paste your key. Verification runs locally using offline Ed25519 cryptography and activates Pro across all three AnalystDeck apps on that PC (up to 2 Windows devices per license).</p>
-          </details>
-          <details class="faq-item">
-            <summary>Is this a subscription or a one-time payment?</summary>
-            <p>AnalystDeck Pro is a one-time payment of <strong>₹299</strong> (India) or <strong>$5</strong> (International) for lifetime access to the current major release across up to 2 personal Windows computers.</p>
-          </details>
-          <details class="faq-item">
-            <summary>Where does financial statement data come from?</summary>
-            <p>Intrinsic Valuation supports primary regulatory filings from <strong>SEC EDGAR</strong> (US companies), <strong>BSE/NSE XBRL and Annual Report PDFs</strong> (Indian companies), as well as user-uploaded Excel/CSV financial statements.</p>
+            <p>After purchase, you receive a signed <code>ADECK-...</code> license key. Open the app on Windows, click <strong>Upgrade / Enter Key</strong>, and paste your key. Verification runs locally using offline Ed25519 cryptography.</p>
           </details>
           <details class="faq-item">
             <summary>What is your refund policy?</summary>
-            <p>We offer a straightforward <strong>7-day refund policy</strong> if the software does not work on your Windows system or fails to meet your modeling workflow. See our <a href="refund.html" style="color: var(--gold-light); text-decoration: underline;">Refund Policy</a> for details.</p>
+            <p>We offer a straightforward <strong>7-day refund policy</strong> if the software does not run properly on your Windows system or fails to meet your analytical workflow. Read our full <a href="refund.html" style="color: var(--gold-bright); text-decoration: underline;">Refund Policy</a>.</p>
           </details>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Direct / Pending Checkout Modal -->
-  <div id="purchase-modal" class="modal-backdrop" onclick="if(event.target===this)closePurchaseModal()">
-    <div class="modal-box">
-      <h3>Get AnalystDeck Pro (₹299 / $5)</h3>
-      <p>Automated Dodo Payments checkout is currently being finalized. To get your instant lifetime <code>ADECK-...</code> license key right away:</p>
-      <div class="code-pill">Email: mailme0219@gmail.com<br/>Subject: AnalystDeck Pro License (₹299 / $5)</div>
-      <p>Include your name and preferred currency (INR ₹299 via UPI or USD $5), and your signed key will be delivered directly to your inbox.</p>
-      <button type="button" class="btn btn-gold btn-sm" onclick="closePurchaseModal()">Close</button>
+  <!-- Checkout Modal -->
+  <div id="checkout-modal" class="modal-overlay" onclick="if(event.target===this)closeCheckoutModal()">
+    <div class="modal-card">
+      <h3 id="modal-title">AnalystDeck Complete Suite — All 3 Apps (₹399 / $7 Forever)</h3>
+      <p>Automated Dodo Payments checkout is currently completing merchant verification. To get your instant lifetime <code>ADECK-...</code> license key right away:</p>
+      <div id="modal-subject" class="code-pill">Email: mailme0219@gmail.com<br/>Subject: AnalystDeck 3-App Suite License (₹399 / $7 — Yours Forever)</div>
+      <p>Include your name and preferred tier (₹299 Single App or ₹399 All-3-Apps Suite), and your signed lifetime key will be delivered directly to your inbox.</p>
+      <button type="button" class="btn btn-gold btn-sm" onclick="closeCheckoutModal()">Close</button>
     </div>
   </div>
 
   <footer>
-    <div class="container footer-inner">
+    <div class="container footer-row">
       <div>
-        <strong>AnalystDeck</strong> &copy; 2026 Sumit Sharma. Educational &amp; analytical software only—not investment advice.
-        <br />Support: <a href="mailto:mailme0219@gmail.com" style="color: var(--gold-primary);">mailme0219@gmail.com</a>
+        <div class="footer-brand">
+          <img src="assets/logo-mark.png" alt="AnalystDeck" />
+          <strong>AnalystDeck</strong>
+        </div>
+        <div>&copy; 2026 Sumit Sharma. Educational &amp; analytical modeling software only—not investment advice.</div>
+        <div style="margin-top: 6px;">Support: <a href="mailto:mailme0219@gmail.com" style="color: var(--gold-bright);">mailme0219@gmail.com</a></div>
       </div>
       <div class="footer-links">
         <a href="index.html">Home</a>

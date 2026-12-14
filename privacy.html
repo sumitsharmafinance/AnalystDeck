@@ -4,14 +4,20 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — AnalystDeck</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <div class="grid-backdrop" aria-hidden="true"></div>
   <header class="navbar">
     <div class="container nav-inner">
       <a href="index.html" class="brand">
-        <div class="brand-mark">AD</div>
-        <div>AnalystDeck</div>
+        <div class="brand-mark-box"><img src="assets/logo-mark.png" alt="AnalystDeck Logo" /></div>
+        <div class="brand-text">
+          <span class="brand-name">AnalystDeck</span>
+          <span class="brand-sub">Privacy Policy</span>
+        </div>
       </a>
       <div class="footer-links">
         <a href="index.html">Home</a>
@@ -23,31 +29,31 @@
 
   <main class="legal-wrap">
     <h1>Privacy Policy</h1>
-    <div class="legal-date">Effective Date: December 14, 2026 • AnalystDeck (by Sumit Sharma)</div>
+    <div class="legal-meta">Effective Date: December 14, 2026 • AnalystDeck (by Sumit Sharma)</div>
 
-    <p>AnalystDeck ("we", "our", or "us") builds local-first financial analysis desktop software for Windows, including <strong>Intrinsic Valuation</strong>, <strong>Intrinsic Fundamentals</strong>, and <strong>Investment Job Radar</strong>. This Privacy Policy explains how information is handled when you use our desktop applications and website.</p>
+    <p>AnalystDeck ("we", "our", or "us") builds local-first financial analysis desktop applications for Windows, including <strong>Intrinsic Valuation</strong>, <strong>Intrinsic Fundamentals</strong>, and <strong>Investment Job Radar</strong>. This Privacy Policy explains how information is handled across our software and website.</p>
 
     <h2>1. Local-First Financial Modeling</h2>
-    <p>Your financial models, custom assumptions, local SQLite databases, uploaded PDFs/spreadsheets, and exported Excel or PDF reports remain locally on your Windows computer. We do not upload your proprietary valuation models or watchlists to external cloud servers.</p>
+    <p>Your financial models, custom assumptions, local SQLite databases, uploaded PDFs/spreadsheets, and exported Excel or PDF reports remain stored locally on your Windows PC. We do not upload your proprietary valuation models or watchlists to external cloud servers.</p>
 
     <h2>2. Public Financial Data Requests</h2>
-    <p>When you search for a public company ticker or fetch regulatory filings, the application connects directly from your computer to public financial data endpoints (such as SEC EDGAR and BSE/NSE) to retrieve financial statements.</p>
+    <p>When you look up a public company ticker or fetch regulatory filings, the software connects directly from your computer to public regulatory endpoints (such as SEC EDGAR and BSE/NSE) to retrieve financial statements.</p>
 
     <h2>3. License Activation &amp; Device Identifier</h2>
-    <p>When you activate an AnalystDeck Pro license key, the software generates a one-way cryptographic hash of your Windows machine identifier locally (stored in <code>~/.analystdeck/license.json</code>) solely to verify license integrity and enforce the 2-device personal license limit. This device hash cannot be reversed to extract personal files.</p>
+    <p>When you activate an AnalystDeck Pro license key (₹299 Single App or ₹399 All-3-Apps Suite), the software generates a one-way cryptographic hash of your Windows machine identifier locally (stored in <code>~/.analystdeck/license.json</code>) solely to verify signature authenticity and enforce the 2-device personal lifetime license limit.</p>
 
     <h2>4. Payment Processing</h2>
-    <p>Online payments are processed securely through our payment partner (Dodo Payments). AnalystDeck does not collect, process, or store your credit/debit card numbers, bank credentials, or UPI PINs. We receive only transaction confirmation details (such as buyer name, email address, and order ID) needed to issue and support your license key.</p>
+    <p>Online payments are processed securely through our Merchant of Record partner (Dodo Payments). AnalystDeck never collects, processes, or stores your credit/debit card numbers, bank credentials, or UPI PINs. We receive only order confirmation details (buyer name, email address, and order ID) needed to issue and support your license key.</p>
 
-    <h2>5. Third-Party AI Keys (Optional)</h2>
-    <p>If you choose to enter your own Gemini API key in Settings for optional AI-assisted thesis drafting, requests are sent directly from your PC to Google's API under your own API credentials.</p>
+    <h2>5. Optional User-Supplied AI Keys</h2>
+    <p>If you voluntarily enter your own Gemini API key in Settings for optional AI-assisted thesis drafting, requests are sent directly from your computer to Google's API under your own credentials.</p>
 
     <h2>6. Contact &amp; Data Requests</h2>
-    <p>For privacy questions, license support, or deletion of purchase records, contact us at <a href="mailto:mailme0219@gmail.com" style="color: var(--gold-light);">mailme0219@gmail.com</a>.</p>
+    <p>For privacy inquiries, license assistance, or deletion of purchase records, email <a href="mailto:mailme0219@gmail.com" style="color: var(--gold-bright);">mailme0219@gmail.com</a>.</p>
   </main>
 
   <footer>
-    <div class="container footer-inner">
+    <div class="container footer-row">
       <div>AnalystDeck &copy; 2026 Sumit Sharma</div>
       <div class="footer-links">
         <a href="index.html">Home</a>
