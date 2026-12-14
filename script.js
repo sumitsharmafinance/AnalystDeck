@@ -159,13 +159,13 @@ function setCurrency(curr) {
   const buy299 = document.getElementById("buy-299-btn");
   const buy399 = document.getElementById("buy-399-btn");
 
-  if (navCta) navCta.textContent = isInr ? "Own Forever — From ₹299" : "Own Forever — From $5";
-  if (heroCta) heroCta.textContent = isInr ? "Buy Once, Own Forever — ₹299 / ₹399" : "Buy Once, Own Forever — $5 / $7";
+  if (navCta) navCta.textContent = isInr ? "Own Forever From ₹299" : "Own Forever From $5";
+  if (heroCta) heroCta.textContent = isInr ? "Buy Once, Own Forever (₹299 / ₹399)" : "Buy Once, Own Forever ($5 / $7)";
   if (freePrice) freePrice.textContent = isInr ? "₹0" : "$0";
   if (singlePrice) singlePrice.textContent = isInr ? "₹299" : "$5";
   if (suitePrice) suitePrice.textContent = isInr ? "₹399" : "$7";
-  if (buy299) buy299.textContent = isInr ? "Buy Intrinsic Valuation — ₹299 Forever" : "Buy Intrinsic Valuation — $5 Forever";
-  if (buy399) buy399.textContent = isInr ? "Buy All 3 Apps Suite — ₹399 Forever" : "Buy All 3 Apps Suite — $7 Forever";
+  if (buy299) buy299.textContent = isInr ? "Buy Intrinsic Valuation (₹299 Forever)" : "Buy Intrinsic Valuation ($5 Forever)";
+  if (buy399) buy399.textContent = isInr ? "Buy All 3 Apps Suite (₹399 Forever)" : "Buy All 3 Apps Suite ($7 Forever)";
 }
 
 function handleTierCheckout(tier) {
@@ -180,13 +180,13 @@ function handleTierCheckout(tier) {
   const mSubject = document.getElementById("modal-subject");
   if (mTitle) {
     mTitle.textContent = isSuite
-      ? "AnalystDeck Complete Suite — All 3 Apps (₹399 / $7 Forever)"
-      : "Intrinsic Valuation Pro — Single App (₹299 / $5 Forever)";
+      ? "AnalystDeck Complete Suite: All 3 Apps (₹399 / $7 Forever)"
+      : "Intrinsic Valuation Pro: Single App (₹299 / $5 Forever)";
   }
   if (mSubject) {
     mSubject.innerHTML = isSuite
-      ? "Email: mailme0219@gmail.com<br/>Subject: AnalystDeck 3-App Suite License (₹399 / $7 — Yours Forever)"
-      : "Email: mailme0219@gmail.com<br/>Subject: Intrinsic Valuation Pro License (₹299 / $5 — Yours Forever)";
+      ? "Email: mailme0219@gmail.com<br/>Subject: AnalystDeck 3-App Suite License (₹399 / $7, Yours Forever)"
+      : "Email: mailme0219@gmail.com<br/>Subject: Intrinsic Valuation Pro License (₹299 / $5, Yours Forever)";
   }
   if (modal) modal.classList.add("open");
 }

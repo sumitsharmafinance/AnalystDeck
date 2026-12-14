@@ -4,7 +4,7 @@ Institutional pitch-black & brushed-gold website for **AnalystDeck** featuring:
 - Official stacked-deck + emerald arrow logo (`assets/logo-mark.png`, `assets/logo-full.png`, `assets/logo-square-black.png`)
 - Interactive Quantitative Terminal & Live Reinvestment-Locked DCF Sandbox
 - All 5 updated **Inside the Software** screenshots (`screen-eic.png`, `screen-assumptions.png`, `screen-preview.png`, `screen-export.png`, `screen-decision.png`) with earlier screenshots removed and local path info redacted
-- **Once You Buy, The App Is Yours Forever** 3-Tier Pricing (`₹0` Free Edition / `₹299` Intrinsic Valuation Pro / `₹399` All-3-Apps Suite)
+- **Once You Buy, The App Is Yours Forever** 3-Tier Pricing (`₹0` Free Edition / `₹299` Intrinsic Valuation Pro / `₹399` All 3 Apps Suite)
 
 ## Push to GitHub Pages
 1. Extract this zip folder.
