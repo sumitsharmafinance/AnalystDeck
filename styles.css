@@ -2,3 +2,9 @@
 @media(max-width:960px){.hero,.two{grid-template-columns:1fr;gap:46px}.hero{padding-block:58px}.hero h1{font-size:clamp(44px,8vw,68px)}.cards{grid-template-columns:1fr}.section{padding-block:54px}.bar{flex-wrap:wrap;gap:14px;padding-block:16px;min-height:0}nav{gap:16px}.stage{max-width:720px}.hero br:first-child{display:none}.hero p{max-width:54ch}.two p{max-width:none}}
 @media(max-width:660px){nav{display:none}.brand{font-size:19px;gap:7px}.brand img{width:32px}.bar .btn{font-size:13px;padding:7px 10px}.row{gap:17px;flex-wrap:wrap}.row .btn{padding:11px 13px}.eyebrow{font-size:10px}.picker button{font-size:13px;padding:6px 8px}.picker{margin-top:16px}.hero{padding-block:42px}.letter p{font-size:18px}.chrome{padding:8px 10px}footer .brand{width:100%}.two{gap:22px}.hero p{font-size:17px}.window{border-radius:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+.frames{display:flex;align-items:center;justify-content:space-between;gap:6px;border-top:1px solid #354256;color:#d2dceb;font-size:13px;text-align:center}
+.frames button{min-width:46px;min-height:42px;color:#bfdaff;font-size:20px}
+.frames button:hover{background:#293349}
+dialog img{max-height:calc(96dvh - 130px);margin:auto}
+#shot{background:#0c111b}
