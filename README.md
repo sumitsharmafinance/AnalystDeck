@@ -1,12 +1,23 @@
-# AnalystDeck Official Website (v5 — Pitch-Black & Brushed Gold)
+# AnalystDeck
 
-Institutional pitch-black & brushed-gold website for **AnalystDeck** featuring:
-- Official stacked-deck + emerald arrow logo (`assets/logo-mark.png`, `assets/logo-full.png`, `assets/logo-square-black.png`)
-- Interactive Quantitative Terminal & Live Reinvestment-Locked DCF Sandbox
-- All 5 updated **Inside the Software** screenshots (`screen-eic.png`, `screen-assumptions.png`, `screen-preview.png`, `screen-export.png`, `screen-decision.png`) with earlier screenshots removed and local path info redacted
-- **Once You Buy, The App Is Yours Forever** 3-Tier Pricing (`₹0` Free Edition / `₹299` Intrinsic Valuation Pro / `₹399` All 3 Apps Suite)
+I’m Sumit Sharma, a finance student and independent developer. I built three free Windows apps for research, exam practice and job hunting.
 
-## Push to GitHub Pages
-1. Extract this zip folder.
-2. Right-click `update_github.ps1` -> **Run with PowerShell** (it automatically removes older screenshots from the repo, copies the 5 new screens + updated HTML/CSS/JS, commits, and pushes to `main`).
-3. Once Dodo Payments approves your account, paste your two live checkout URLs into `DODO_CHECKOUT_URL_299` and `DODO_CHECKOUT_URL_399` at the top of `script.js`.
+[Explore AnalystDeck](https://sumitsharmafinance.github.io/AnalystDeck/) · [Get the RC7 prerelease](https://github.com/sumitsharmafinance/AnalystDeck/releases/tag/v1.0.0-rc.7) · [Report a bug](https://github.com/sumitsharmafinance/AnalystDeck/issues)
+
+## Download for Windows x64
+
+Select the appropriate .exe file under Assets. Source archives contain the website. These are unsigned test builds. Read the release notes, back up prior work and verify the SHA-256 checksum before running an installer.
+
+| App | What you can try |
+| --- | --- |
+| ValuMetric | Explore valuation assumptions, compare scenarios and audit Excel exports. |
+| Charter Prep | Study with your own PDFs, take timed practice tests and review formulas. |
+| AlphaScout | Discover finance roles, track applications and export a shortlist. Requires Microsoft Edge WebView2. |
+
+ValuMetric is experimental. No company passed full financial validation in the prior 103-company review. Always audit financial data and assumptions independently. Do not rely on the estimates for investment decisions.
+
+**Feedback** — Include your app and Windows versions and steps to reproduce. Remove personal data, API keys and private documents before posting. [Privacy](https://sumitsharmafinance.github.io/AnalystDeck/privacy.html)
+
+[Support my work](https://sumitsharmafinance.github.io/AnalystDeck/#support) if you find the apps useful. Contributions are optional and unlock no features.
+
+CFA® and Chartered Financial Analyst® are registered trademarks owned by CFA Institute. AnalystDeck Charter Prep is an independent tool and is not affiliated with, endorsed by, sponsored by, or certified by CFA Institute.
